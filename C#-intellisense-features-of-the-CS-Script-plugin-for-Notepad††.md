@@ -1,35 +1,43 @@
 # Features
+- CLR Type members auto-completion. (Ctrl+Space or type '.')
+    
+    ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/autocomplete.png)    
+        
+- Show Member info
 
-Note: some features are being subject of the current migration to Roslyn. And while the migration is fully complete for Auto-completion and Code Formatting some other features may not fully work with C# 6. See C# 6 support for details
+    The info is implemented as a non-interactive tooltip. It pops up by rolling mouse over the C# syntax token. It cannot be triggered by any shortcut.
 
-CLR Type members auto-completion. (Ctrl+Space or type '.')
-            
+    ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/memberinfo.png)    
 
-Show Member info
-The info is implemented as a non-interactive tooltip. It pops up by rolling mouse over the C# syntax token. It cannot be triggered by any shortcut.
-           
+- Show Method Info (overloads) popup while typing. 
 
-Show Method Info (overloads) popup while typing. 
-The info is implemented as a interactive tooltip: you can iterate through method overloads with the up and down buttons .
+    The info is implemented as a interactive tooltip: you can iterate through method overloads with the up and down buttons.
 Triggered either automatically by typing '(' or by  F6 shortcut. For both triggers to work it is required that caret should be further the method opening bracket.
 If this condition is not met the info will not popup.  The info will also not popup if the method information cannot be obtained (e.g. because of compiling error).
+
+    ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/methodinfo.png)   
+
+- Adding missing 'usings'.  (Ctrl+.)
+
+    ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/missing_usings.png)   
            
+- Go to definition (F12)
+  - in C# source code
+  - in the reconstructed referenced assembly.
 
-Adding missing 'usings'.  (Ctrl+.)
-           
+  ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/gotodef.png)        
 
-Go to definition (F12)
-- in C# source code
-- in the reconstructed referenced assembly.
-          
+- Formatting C# source code (Ctrl+F82)
 
-Formatting C# source code (Ctrl+F82)
-Before
+    _Before_
 
-After
+  ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/formatting.before.png)        
+
+    _After_
  
+  ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/formatting.after.png)        
 
-Usage
+# Usage
 
 
 "CS-Script Intellisense" will display the completion suggestions when the '.' character is typed or the plugin shortcut is pressed. The plugin is bound to "Ctrl+." shortcut by default.
