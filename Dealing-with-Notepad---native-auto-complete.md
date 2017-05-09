@@ -1,5 +1,4 @@
 
-# Dealing with Notepad++ native auto-complete
 _CS-Script for Notepad++_ offers a complete true Intellisense for solution fr C#/VB code. Thus any additional codding assistance from the editor isn't really required. Particularly because any context nonspecific solution (e.g. Notepad++ auto-completion) can hardly compete with rich context based codding assistance tools typically found in the top shelf IDEs (e.g. Visual Studio Intellisense) . 
 
 > _Notepad++ auto-completion is a feature logically consistent with Intellisense user experience. It is a popup suggestion list where the user can select the suggestion to auto-complete partially typed word instead of completing it manually (by typing). However as opposite to Intellisesne auto-completion suggestion list mainly consist of pre-configured (hard-codded) frequently used words and does not reflect the nature of the object, whose member is being completed._
@@ -15,15 +14,15 @@ While manual triggering of Notepad++ auto-completion is suppressed for {"*.cs"} 
 
 Do a simple experiment:
 * Ensure you have the following configuration for this experiment:
-![](config.png)
+![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/config.png)
 
 * Open any *.cs file and type type character 'C'. The suggestion list will immediately popup:
 
-![](popup.png)
+![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/popup.png)
 
-This behavior cannot be prevented for specific document types (e.g. {"*.cs"}) as Notepad++ controls it via the editor *global* settings. Meaning that if you want to have uninterrupted C# Intellisense experience you may want to disable automatic triggering of the Notepad++ auto-complete from the configuration:
+This behavior cannot be prevented for specific document types (e.g. `*.cs`) as Notepad++ controls it via the editor *global* settings. Meaning that if you want to have uninterrupted C# Intellisense experience you may want to disable automatic triggering of the Notepad++ auto-complete from the configuration:
 
-![](config2.png)
+![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/config2.png)
 
 *_Note: this will not disable auto-completion for other languages but only disable its automatic triggering. The auto-completion can be triggered at any time manually by pressing ```Ctrl+Space``` key combination._*
 
