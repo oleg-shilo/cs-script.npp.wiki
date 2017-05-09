@@ -1,6 +1,6 @@
 ### *More detailed feature description by categories:*
-* __*[Intellisense](intellisense.md)*__
-* __*[Script Execution](execution.md)*__
+* __*[Intellisense](https://github.com/oleg-shilo/cs-script.npp/wiki/C%23-intellisense-features-of-the-CS-Script-plugin-for-Notepad%E2%80%A0%E2%80%A0)*__
+* __*[Script Execution](https://github.com/oleg-shilo/cs-script.npp/wiki/Script-Execution)*__
 ----
 ## Installlation
 
