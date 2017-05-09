@@ -1,6 +1,7 @@
 _Sometimes it is preferred/required to perform a manual plugin installation. This is a simple and yet potentially troublesome process. This article is will guide you through this process._
 
 _**Background**_
+
 In some cases after plugin installation Notepad++ (N++) may report  "This plugin is not compatible 
 with current version of Notepad++." failure at startup and manual installation may be performed to address the issue.
 
