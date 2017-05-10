@@ -40,7 +40,7 @@ Output Panel
 
 * Interception of the Console output of the executing script into 'Console' output panel.  If the 'Intercept StdOut' is checked the console window of the script being executed will be hidden and all the Standard Outputstream content will be redirected to the output panel. Note that this does not affect neither Standard Input nor Error Output streams.
 
-_Be careful when using this feature for the scripts using Console.ReadKey or Console.ReadLine methods. Without console window visible it is impossible to make Console input thus it will affect the runtime behavior of your script._
+  Be careful when using this feature for the scripts using Console.ReadKey or Console.ReadLine methods. Without console window visible it is impossible to make Console input thus it will affect the runtime behavior of your script.
 
     ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/consoleintercept.png)
 
@@ -69,12 +69,13 @@ The plugin's C# file project/execution model is based on the CS-Script C# source
 
 ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/load.png)
 
-The referenced assemblies are resolved automatically from the "using <namespace>;" clauses. The CS-Script //css_ref (or //css_reference) directives can be used to reference assemblies explicitly.
-Extra C# files can also be added to the logical C# project with the //css_inc (or //css_include) directives.
+The referenced assemblies are resolved automatically from the `using <namespace>;` clauses. The CS-Script `//css_ref` (or `//css_reference`) directives can be used to reference assemblies explicitly.
+Extra C# files can also be added to the logical C# project with the `//css_inc` (or `//css_include`) directives.
 The information about all CS-Script directives (~8 in total) can be found here: http://www.csscript.net/help/Directives.html. 
-The majority of the dependency scenarios can be handled by just two directives:  //css_inc and //css_ref. And in many case there is even no need for any CS-Script directives at all as a plain vanilla C# file is usually compatible with the CS-Script Intellisense model.   
+The majority of the dependency scenarios can be handled by just two directives:  `//css_inc` and `//css_ref`. And in many case there is even no need for any CS-Script directives at all as a plain vanilla C# file is usually compatible with the CS-Script Intellisense model.   
 The following are the samples of how to use the CS-Script directives:
 Including the C# file math.cs containing the Math class definition
+
 ```C#
 //css_inc math.cs;
 using System;
@@ -101,7 +102,7 @@ class Script
     }
 }
 ```
-_**NOTE:**_ All CS-Script directives and 'using' clauses are processed on the file reloading. Thus if the new directive or 'using' clauses added to the "current document" you may want to re-generate the project structure with the Reload button.
+_**NOTE:**_ All CS-Script directives and `using` clauses are processed on the file reloading. Thus if the new directive or 'using' clauses added to the "current document" you may want to re-generate the project structure with the Reload button.
 
 ![](https://github.com/oleg-shilo/cs-script.npp/blob/master/wiki/reload.png)
 
