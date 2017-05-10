@@ -127,4 +127,4 @@ The acceptable entry point signatures are:
  void main(string[] args) 
 ```
 #### Elevated scripts
-There is one script directive, which is not part of the CS-Script directives. It is "//css_npp asadmin". It is a simple pure Notepad++ directive, which forces the script to be executed with the elevated privileges.
+There is one script directive, which is not part of the CS-Script directives. It is `//css_npp asadmin`. It is a simple pure Notepad++ directive, which forces the script to be executed with the elevated privileges.
