@@ -108,7 +108,7 @@ _**NOTE:**_ All CS-Script directives and `using` clauses are processed on the fi
 
 #### Classless scripts
 
-One of the CS-Script directives "//css_args /ac" allows execution of the scripts [without the script class defined](http://www.csscript.net/help/AutoClass.html). Such classless scripts sometimes may be practical to use as they provide more convenient code structure and yet they are fully supported by Notepad++ Intellisense.  Also the latest script engine version distributed with Notepad++ plugin allows non-static entry points:
+One of the CS-Script directives `//css_args /ac` allows execution of the scripts [without the script class defined](http://www.csscript.net/help/AutoClass.html). Such classless scripts sometimes may be practical to use as they provide more convenient code structure and yet they are fully supported by Notepad++ Intellisense.  Also the latest script engine version distributed with Notepad++ plugin allows non-static entry points:
 
 ```C#
 //css_inc math.cs;
