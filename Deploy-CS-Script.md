@@ -20,6 +20,6 @@ Alternatively, you can just click "Enable .NET 5/Core integration"
 # Limitations:
 Note, the above steps will allow you to execute C# scripts under .NET 5/Core scripts when you execute them from Notepad++. Though the built-in debugger (comes with the plugin) in this case will be disabled as it is incompatible with the .NET Core runtime. 
 
-And if you want to enable the IntelliSense for the latest C# you will need to install latest 
+And if you want to enable the IntelliSense for the latest C# syntax you will need to install/enable an additional CS-Script component [Syntaxer](https://github.com/oleg-shilo/cs-script.npp/wiki/Deploy-Syntaxer)
 
 
