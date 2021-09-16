@@ -15,7 +15,11 @@ choco install cs-script
 
 After that, you can open Notepad++ and navigate to the _CS-Script Settings_ dialog and select the "Installed CS-Script" option for the engine location:
  
+![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/net_core_settings.png)
+
 Alternatively, you can just click "Enable .NET 5/Core integration"
+
+![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/enable_core.png)
 
 # Limitations:
 Note, the above steps will allow you to execute C# scripts under .NET 5/Core scripts when you execute them from Notepad++. Though the built-in debugger (comes with the plugin) in this case will be disabled as it is incompatible with the .NET Core runtime. 
