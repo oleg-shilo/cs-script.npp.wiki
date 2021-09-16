@@ -1,3 +1,5 @@
+# Running scripts on .NET 5 and .NET Core
+ 
 The CS-Script engine is distributed with the Notepad++ plugin itself. Though this embedded script engine targets .NET Framework runtime. The same runtime the plugin is running on. 
 
 This creates a problem if the user wants to run C# code targeting .NET 5/Core. Or wants to use C# syntax higher than C# 7.
@@ -14,3 +16,10 @@ choco install cs-script
 After that, you can open Notepad++ and navigate to the _CS-Script Settings_ dialog and select the "Installed CS-Script" option for the engine location:
  
 Alternatively, you can just click "Enable .NET 5/Core integration"
+
+# Limitations:
+Note, the above steps will allow you to execute C# scripts under .NET 5/Core scripts when you execute them from Notepad++. Though the built-in debugger (comes with the plugin) in this case will be disabled as it is incompatible with the .NET Core runtime. 
+
+And if you want to enable the IntelliSense for the latest C# you will need to install latest 
+
+
