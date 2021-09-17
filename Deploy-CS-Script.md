@@ -21,6 +21,11 @@ Alternatively, you can just click "Enable .NET 5/Core integration"
 
 ![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/enable_core.png)
 
+
+You can also do it from Notepad++ from the "Update" tab in the Settings dialog:
+ 
+![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/upgrade_services.png)
+
 # Limitations:
 Note, the above steps will allow you to execute C# scripts under .NET 5/Core scripts when you execute them from Notepad++. Though the built-in debugger (comes with the plugin) in this case will be disabled as it is incompatible with the .NET Core runtime. 
 
