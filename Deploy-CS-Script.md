@@ -21,7 +21,11 @@ Alternatively, you can just click "Enable .NET 5/Core integration"
 
 ![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/enable_core.png)
 
+Note, you can update CS-Script either from PowerShell (or command prompt) with the following command:
 
+```
+choco upgrade cs-script
+```
 You can also do it from Notepad++ from the "Update" tab in the Settings dialog:
  
 ![](https://github.com/oleg-shilo/cs-script.npp/raw/master/wiki/upgrade_services.png)
